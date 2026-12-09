@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="01.Enums/01.Enums.csproj" />
+  <Project Path="02.Structs/02.Structs.csproj" />
+  <Project Path="03.Nullable/03.Nullable.csproj" />
+  <Project Path="HomeWork05/HomeWork05.csproj" />
+</Solution>
