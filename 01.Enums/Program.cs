@@ -82,7 +82,7 @@ else
                                                                    ПРАКТИКА
     ======================================================================================================================================
 
-    Завдання «Спосіб доставки»:
+    Завдання 1 «Спосіб доставки»:
     1. Додайте файл DeliveryMethod.cs з namespace Shop; і перелічуванням DeliveryMethod: Pickup, NovaPoshta, Courier.
     2. Додайте файл Shipment.cs з класом Shipment і приватними полями int orderNumber, DeliveryMethod method. Конструктор
        Shipment(int orderNumber, DeliveryMethod method).
@@ -91,14 +91,14 @@ else
     4. Метод void PrintInfo() — «Замовлення №7: Courier, доставка 150 грн».
     5. У Program.cs створіть три відправлення — №7 (Courier), №8 (NovaPoshta), №9 (Pickup) — і для кожного викличте PrintInfo.
 
-    Завдання 1 «Звернення в підтримку»:
+    Завдання 2 «Звернення в підтримку»:
     1. Додайте перелічування TicketPriority: Low, Normal, High.
     2. Додайте клас Ticket з приватними полями int number, TicketPriority priority і конструктором з двома параметрами.
     3. Метод int GetResponseHours() — switch expression: Low — 48, Normal — 24, High — 4, гілка _ кидає InvalidOperationException.
     4. Метод void PrintInfo() — «Звернення №12 (High): відповідь протягом 4 год».
     5. У Program.cs створіть три звернення з різним пріоритетом і виведіть інформацію про кожне.
 
-    Завдання 2 «Категорії товарів»:
+    Завдання 3 «Категорії товарів»:
     1. Додайте перелічування Category: Laptops, Phones, Accessories.
     2. Додайте клас Product з приватними полями string name, decimal price, Category category. Конструктор з трьома параметрами,
        метод Category GetCategory() тілом-виразом і метод void PrintInfo() — «Мишка: 600 грн».
