@@ -50,9 +50,11 @@ order.Ship();
 order.PrintInfo();                                    // у дорозі
 
 // ===== Enum.TryParse =====
-Console.Write("Новий статус (New, Paid, Shipped, Delivered, Cancelled): ");
+//Console.Write("Новий статус (New, Paid, Shipped, Delivered, Cancelled): ");
+Console.Write($"Новий статус: {string.Join(" ", Enum.GetNames<OrderStatus>())}");
+
 // Як int.TryParse: true / false — чи вдалося, а сам статус — в out-змінну; true посередині — не зважати на регістр
-if (Enum.TryParse(Console.ReadLine(), ignoreCase: true, out OrderStatus newStatus))
+if (Enum.TryParse(Console.ReadLine(), ignoreCase: false, out OrderStatus newStatus))
 {
     Console.WriteLine($"Ви обрали статус {newStatus}");
 }
