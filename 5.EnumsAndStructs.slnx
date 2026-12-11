@@ -3,4 +3,5 @@
   <Project Path="02.Structs/02.Structs.csproj" />
   <Project Path="03.Nullable/03.Nullable.csproj" />
   <Project Path="HomeWork05/HomeWork05.csproj" />
+  <Project Path="HW05Solution/HW05Solution.csproj" Id="a4d0ac37-cf66-4df7-9b4b-042dd7d45c17" />
 </Solution>
